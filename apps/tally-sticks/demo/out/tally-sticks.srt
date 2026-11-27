@@ -1,0 +1,79 @@
+1
+00:00:03,211 --> 00:00:07,484
+Instead of a flat variance spreadsheet, every cost centre sits
+
+2
+00:00:07,484 --> 00:00:10,861
+as a split hazelwood tally stick in winter light.
+
+3
+00:00:11,858 --> 00:00:15,698
+The top half is the budget stock; the bottom half is the
+
+4
+00:00:15,698 --> 00:00:20,978
+actual foil. Overspend slides the foil right, opening a stepped variance gap.
+
+5
+00:00:21,779 --> 00:00:24,908
+Switching to Price vs volume highlights the
+
+6
+00:00:24,908 --> 00:00:28,109
+exact driver segments inside each split gap.
+
+7
+00:00:28,914 --> 00:00:35,664
+The Materiality lens isolates cost centres that crossed the 5% or $2,000 threshold.
+
+8
+00:00:36,473 --> 00:00:43,273
+Today’s panel ranks the largest unexplained variances, recurring forecast padding, and favourable offsets.
+
+9
+00:00:44,075 --> 00:00:48,025
+Focusing a stick opens its exact price, volume, and mix split.
+
+10
+00:00:48,834 --> 00:00:54,484
+View-as switches between the Finance lead’s full rack and a Cost-centre owner’s sticks.
+
+11
+00:00:55,284 --> 00:00:58,824
+Switching back to Finance lead restores all twelve cost centres.
+
+12
+00:00:59,640 --> 00:01:02,465
+List view shows the variance bridge table with
+
+13
+00:01:02,465 --> 00:01:05,290
+the exact same numbers for the selected month.
+
+14
+00:01:06,102 --> 00:01:10,089
+Survey breaks down every line item so price +
+
+15
+00:01:10,089 --> 00:01:13,722
+pure volume + mix reconciles to the cent.
+
+16
+00:01:14,525 --> 00:01:22,065
+Cargo manifest imports actuals CSV rows and flags unknown codes or malformed months.
+
+17
+00:01:22,880 --> 00:01:27,210
+Harbour master records the variance notes required for every material month.
+
+18
+00:01:28,022 --> 00:01:30,942
+Reforecast tracks MAPE and flags four or more
+
+19
+00:01:30,942 --> 00:01:33,992
+consecutive months of positive bias as padding.
+
+20
+00:01:34,797 --> 00:01:40,337
+And Post-voyage report prints the full-year decomposition and Q4 run-rate exit gap.
